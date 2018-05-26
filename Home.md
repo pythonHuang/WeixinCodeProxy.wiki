@@ -1,7 +1,7 @@
 Welcome to the WeixinCodeProxy wiki!
 Welcome to the WeixinCodeProxy wiki!
 WeixinCodeProxy
-微信授权代权，微信授权代理解决微信OAuth2.0网页授权只能设置一个回调域名的问题
+微信登陆授权代权，微信登陆授权代理解决微信OAuth2.0网页授权只能设置一个回调域名的问题
 
 使用方法
 部署weixin-code-proxy.html至你的微信授权回调域名的目录下
